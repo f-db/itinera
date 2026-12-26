@@ -1,0 +1,92 @@
+// Least-privilege OpenCode configuration for Itinera (coordinated with @lor3nz03 on Linux).
+// Rules are evaluated top-to-bottom and the last matching rule wins.
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permissions": [
+    {
+      "action": "shell",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr merge *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr review *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push --force *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push -f *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push * --force *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push * -f *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push *--force*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push * main*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push origin main*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push * HEAD:main*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git push * :main*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git reset --hard*",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "rm -rf *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "rm -fr *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "rm * -rf *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "rm * -fr *",
+      "effect": "deny"
+    }
+  ]
+}

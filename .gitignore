@@ -1,0 +1,44 @@
+# Data & SQLite
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python / uv / caches / coverage
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Playwright / E2E artifacts
+test-results/
+playwright-report/
+
+# Frontend / Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Temporary RPAC working drafts
+.agents/plans/
+
+# OS & editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
